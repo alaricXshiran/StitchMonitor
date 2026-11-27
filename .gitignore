@@ -1,0 +1,9 @@
+# Arduino / PlatformIO build output
+build/
+.pio/
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+# Private notes and reports that must not be published
+_private/
