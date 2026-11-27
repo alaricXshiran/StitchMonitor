@@ -78,6 +78,10 @@ This is a prototype, and these are the improvements I'd make next:
 - **Single unit.** The dashboard assumes one machine (`UNIT1`). Supporting a whole factory floor needs a filter or summary per unit.
 - **Temperature is stored as text,** in one row that gets overwritten, so there's no history.
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## Author
 
 **Alaric Shiran**: [Portfolio](https://alaricxshiran.github.io/) · [GitHub](https://github.com/alaricXshiran)
